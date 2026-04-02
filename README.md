@@ -61,27 +61,9 @@ This project utilized Generative AI as a technical mentor to bridge the gap betw
 
     The C Programming Language (K&R)
 
-Author: [Your Name]
+Author: Rodgers Mwangi
 
 Date: February 2026
 
 
 ---
-
-### Final "Nail It" Instructions:
-1.  **Save the file:** Ensure it is named exactly `README.md` (all caps, `.md` extension).
-2.  **Add it to Git:** Run `git add README.md` in your terminal.
-3.  **Commit and Push:** ```bash
-    git commit -m "Complete project documentation with README"
-    git push origin main
-    ```
-
-
-
-[Creating a README for your GitHub Repository](https://www.youtube.com/watch?v=7Tk15l23Ctg)
-
-This video provides a step-by-step walkthrough on how to properly set up and format a README file to ensure your project is understandable and professional for any reviewers.
-
-
-http://googleusercontent.com/youtube_content/2
-
